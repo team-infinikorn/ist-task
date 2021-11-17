@@ -37,13 +37,8 @@ app/.DS_Store
 app/assets/.DS_Store
 
 # dotenv
-.env
-.env.local
-.env.development
 .env.development.local
-.env.production
 .env.production.local
-.env.test
 .env.test.local
 
 /public/packs
@@ -58,7 +53,6 @@ config/master.key
 
 # dotenv
 # TODO Comment out this rule if environment variables can be committed
-.env
 
 ## Environment normalization:
 /.bundle
@@ -107,3 +101,4 @@ tmtagsHistory
 /yarn-error.log
 yarn-debug.log*
 .yarn-integrity
+config.bat
